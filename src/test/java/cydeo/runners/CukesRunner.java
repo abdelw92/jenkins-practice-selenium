@@ -11,6 +11,7 @@ import org.junit.runner.RunWith;
                 "html:target/cucumber-reports.html",
                 "me.jvt.cucumber.report.PrettyReports:target/cucumber",
                 },
+
         features = "src/test/resources/features",
         glue = "cydeo/steps",
         publish = true
