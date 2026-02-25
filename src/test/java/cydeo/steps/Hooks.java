@@ -16,7 +16,7 @@ public class Hooks {
 
     @Before
     public void setup() {
-        System.out.println("--------- Before Method is Executed ---------");
+        System.out.println("--------- Before Method is  Executed ---------");
     }
 
 
